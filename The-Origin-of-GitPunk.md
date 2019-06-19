@@ -5,23 +5,23 @@ just remembered what it was that i was forgetting earlier :( (facepalm)
 heh, of course :P
  
 [‎6/‎19/‎2019 2:45 PM]  
-shallow clones.. so you don't have to pull down the huge database somebody checked in at the beginning of the project, especially for automated builds
-hpf had that problem.. repo took forever to clone
+shallow clones.. so you don't have to pull down the huge database somebody checked in at the beginning of the project, especially for automated builds  
+prior client had that problem.. repo took forever to clone
  
 [‎6/‎19/‎2019 2:47 PM]   
 shallow clones sounds like the antagonist in a sci-fi movie :P
  
 [‎6/‎19/‎2019 2:47 PM]  
-lol that's pretty good
+lol that's pretty good  
 there's a basis for your screenplay
  
 [‎6/‎19/‎2019 2:47 PM]   
-nice
-it will all be loosely git related, so everyone will think it's really inspired, and one guy in the back saying "but... that's just git!"P
+nice  
+it will all be loosely git related, so everyone will think it's really inspired, and one guy in the back saying "but... that's just git!"P  
 keannu reeves would be involved...
  
 [‎6/‎19/‎2019 2:48 PM]  
-(rofl)
+(rofl)  
 cybergit or gitpunk
  
 [‎6/‎19/‎2019 2:49 PM]   
@@ -61,17 +61,17 @@ the last human alive would die yelling "WHY DIDN'T YOU FOLLOW THE DOCUMENTED PRO
 some shadow clones try to modify themselves but become corrupted because they don't have the history of the full clones
  
 [‎6/‎19/‎2019 3:01 PM]  
-oooh yes
-two clone lines attempt to merge their dna to make a repaired individual, but mishandle merge conflicts and become weaker as a result
+oooh yes  
+two clone lines attempt to merge their dna to make a repaired individual, but mishandle merge conflicts and become weaker as a result  
  
 [‎6/‎19/‎2019 3:03 PM]  
-failed merges are "disposed of"
+failed merges are "disposed of"  
  
 [‎6/‎19/‎2019 3:04 PM]  
 seems like there should be something about one shadow clone succeeding in rebasing himself onto some other dna and becoming much more powerful
  
 [‎6/‎19/‎2019 3:05 PM]  
-for this move to be proper, it should be composed using git with multiple creators editing each other's work :P
+for this move to be proper, it should be composed using git with multiple creators editing each other's work :P  
 god, could you imagine how meta that would be? :P
 
 [‎6/‎19/‎2019 3:41 PM]  
